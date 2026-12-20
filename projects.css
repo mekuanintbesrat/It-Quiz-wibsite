@@ -1,0 +1,12 @@
+/* Shared styles for the three demo projects */
+body { font-family: "Public Sans", system-ui, sans-serif; background: #f1f5f3; color: #12263a; line-height: 1.6; }
+.topbar { background: #12263a; }
+.topbar a { color: #f1c24f; text-decoration: none; font-weight: 600; }
+.topbar a:hover { text-decoration: underline; }
+h1, h2 { font-family: "Bricolage Grotesque", system-ui, sans-serif; font-weight: 800; }
+.panel { background: #fff; border: 1px solid #cfdad5; border-top: 4px solid #1e6b64; border-radius: 6px; padding: 1.5rem; }
+.btn-accent { background: #e0a526; border: 2px solid #e0a526; color: #12263a; font-weight: 600; }
+.btn-accent:hover { background: #b9830f; border-color: #b9830f; color: #fff; }
+.result-box { background: #12263a; color: #fff; border-radius: 6px; padding: 1.25rem; }
+.result-box .big { font-family: "Bricolage Grotesque", sans-serif; font-size: 2.6rem; font-weight: 800; color: #f1c24f; line-height: 1; }
+a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible { outline: 3px solid #e0a526; outline-offset: 2px; }
